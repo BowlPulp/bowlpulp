@@ -1,46 +1,5 @@
-<h1 align="center">Hey, I'm Kartik 👋</h1>
+<img src="./assets/intro-black.svg" width="100%" alt="hi, i'm kartik arora. i study computer science and ship apps on the side. currently building the next random idea that came into my head.">
 
-<p align="center">
-  <b>Full-Stack Developer building things for the web.</b>
-</p>
+**ideas that survived:** [tuningmac](https://tuningmac.com), an equalizer for your whole mac, and [scoresmac](https://scoresmac.com), live scores in your menu bar
 
-<p align="center">
-  I like turning ideas into products — from the first line of code to deployment.
-</p>
-
-<p align="center">
-  <a href="mailto:bowlpulp@gmail.com">Email</a>
-</p>
-
----
-
-## About
-
-I'm Kartik, a Computer Science student and full-stack developer based in India.
-
-I enjoy building **web apps, SaaS products and tools** that solve real problems. 
-Most of my work involves working across the entire stack — UI, APIs, databases, 
-authentication and deployment.
-
-Outside of code, I'm usually somewhere between **startups, gaming, crypto and 
-building the next random idea that came into my head.**
-
-### Currently
-
-- 🔨 Building products and client projects through **[BowlPulp](https://bowlpulp.com)**
-- 🌐 Working primarily with **Next.js, React & Node.js**
-- 🧠 Exploring **AI, SaaS & developer tools**
-- 💼 Open to **internships, freelance work & collaborations**
-
----
-
-## What I Build
-
-```text
-Frontend        →  React · Next.js · TypeScript · Tailwind
-Backend         →  Node.js · Express · REST APIs
-Databases       →  PostgreSQL · MongoDB · Supabase
-ORM / Tools     →  Prisma · Redis · Git · Docker
-Infrastructure  →  Vercel · Render · Cloudinary
-Payments        →  Razorpay · Stripe
-APIs            →  Moralis · Etherscan
+**got a worse idea?** tell me on [x](https://x.com/bowlpulpcs) or [linkedin](https://www.linkedin.com/in/kartikarora5832/)
